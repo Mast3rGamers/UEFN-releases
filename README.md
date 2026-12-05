@@ -249,3 +249,8 @@ This repository has the goal of archiving the manifest of every UEFN release.
 | UEFN 43.10 CL-60458657 | tzm-QvHdhhsQKVQFZkuH-5JexO0sbQ |
 | UEFN 43.12 CL-60598086 | y_bgFgQ2nGALfV5GQUWsp3MoBTJOXg |
 | UEFN 43.12 CL-60809112 | YkwvVGnOJiI1qvxkM0an9JJN8tQkOw |
+
+# Season 44
+| Build                  | Manifest                       |
+| ---------------------- | ------------------------------ |
+| UEFN 44.00 CL-61084164 | KaCJTjDnH4dUEfw5b0ObqLkTl7BmEQ |
