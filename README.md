@@ -254,3 +254,4 @@ This repository has the goal of archiving the manifest of every UEFN release.
 | Build                  | Manifest                       |
 | ---------------------- | ------------------------------ |
 | UEFN 44.00 CL-61084164 | KaCJTjDnH4dUEfw5b0ObqLkTl7BmEQ |
+| UEFN 44.00 CL-61384392 | XP-FEr26Ed-sY94Tck6u-C8VbVT_Zw |
