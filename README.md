@@ -255,3 +255,4 @@ This repository has the goal of archiving the manifest of every UEFN release.
 | ---------------------- | ------------------------------ |
 | UEFN 44.00 CL-61084164 | KaCJTjDnH4dUEfw5b0ObqLkTl7BmEQ |
 | UEFN 44.00 CL-61384392 | XP-FEr26Ed-sY94Tck6u-C8VbVT_Zw |
+| UEFN 44.00 CL-61638074 | Y0738ZK4_sJaSgqnwU-S4NRO48L8uA |
